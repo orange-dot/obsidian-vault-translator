@@ -1,0 +1,61 @@
+{
+  "id": "default",
+  "name": "Default Translator Glossary",
+  "entries": [
+    {
+      "source": "Obsidian",
+      "target": "Obsidian",
+      "preserve": true
+    },
+    {
+      "source": "Codex",
+      "target": "Codex",
+      "preserve": true
+    },
+    {
+      "source": "Markdown",
+      "target": "Markdown",
+      "preserve": true
+    },
+    {
+      "source": "vault",
+      "target": "vault",
+      "preserve": true
+    },
+    {
+      "source": "frontmatter",
+      "target": "frontmatter",
+      "preserve": true
+    },
+    {
+      "source": "skill",
+      "target": "skill",
+      "preserve": true
+    },
+    {
+      "source": "Dataview",
+      "target": "Dataview",
+      "preserve": true
+    },
+    {
+      "source": "Kanban",
+      "target": "Kanban",
+      "preserve": true
+    },
+    {
+      "source": "Graph View",
+      "target": "Graph View",
+      "preserve": true
+    },
+    {
+      "source": "wikilink",
+      "target": "wikilink",
+      "preserve": true
+    },
+    {
+      "source": "plugin",
+      "target": "plugin",
+      "preserve": true
+    }
+  ]
+}

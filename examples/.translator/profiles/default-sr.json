@@ -1,0 +1,17 @@
+{
+  "id": "default-sr",
+  "name": "Default Serbian",
+  "targetLanguage": "sr",
+  "sourceLanguage": "en",
+  "defaultSkillId": "english-to-serbian-tech-translator",
+  "glossaryIds": [
+    "default"
+  ],
+  "preserveFrontmatter": true,
+  "preserveCodeFences": true,
+  "preserveInlineCode": true,
+  "preserveHeadings": true,
+  "preserveMarkdownLinks": true,
+  "preserveComments": true,
+  "extraInstructions": "Prefer clear technical Serbian in Latin script while preserving canonical product names, frontmatter keys, relative link targets, and glossary preserve terms."
+}

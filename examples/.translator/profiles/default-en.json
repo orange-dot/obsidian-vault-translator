@@ -1,0 +1,17 @@
+{
+  "id": "default-en",
+  "name": "Default English",
+  "targetLanguage": "en",
+  "sourceLanguage": "auto-detect",
+  "defaultSkillId": "serbian-to-english-tech-translator",
+  "glossaryIds": [
+    "default"
+  ],
+  "preserveFrontmatter": true,
+  "preserveCodeFences": true,
+  "preserveInlineCode": true,
+  "preserveHeadings": true,
+  "preserveMarkdownLinks": true,
+  "preserveComments": true,
+  "extraInstructions": "Prefer clear contemporary English for technical prose while preserving canonical product names, file paths, code literals, and fixed terminology exactly."
+}

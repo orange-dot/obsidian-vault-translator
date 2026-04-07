@@ -1,0 +1,4 @@
+.vault-translator-modal textarea,
+.vault-translator-modal input[type="text"] {
+	width: 100%;
+}

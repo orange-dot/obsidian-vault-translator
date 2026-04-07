@@ -1,0 +1,17 @@
+{
+  "id": "serbian-to-english-tech",
+  "name": "Serbian To English Technical",
+  "targetLanguage": "en",
+  "sourceLanguage": "sr",
+  "defaultSkillId": "serbian-to-english-tech-translator",
+  "glossaryIds": [
+    "default"
+  ],
+  "preserveFrontmatter": true,
+  "preserveCodeFences": true,
+  "preserveInlineCode": true,
+  "preserveHeadings": true,
+  "preserveMarkdownLinks": true,
+  "preserveComments": true,
+  "extraInstructions": "Translate Serbian or mixed Serbian-English engineering notes into natural English suitable for an Obsidian vault. Preserve frontmatter keys, tags, relative link targets, Dataview queries, and code literals exactly."
+}
